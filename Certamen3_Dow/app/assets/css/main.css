@@ -1,0 +1,10 @@
+@import "tailwindcss";  
+@import "@nuxt/ui";
+
+@utility bg-brand-gradient {
+  background-color: #F6F2FF;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgb(108 76 241 / 0.25), transparent 50%),
+    radial-gradient(circle at 80% 20%, rgb(45 27 105 / 0.22), transparent 50%),
+    linear-gradient(180deg, #FFFFFF 0%, #F6F2FF 90%);
+}

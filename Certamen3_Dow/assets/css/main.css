@@ -1,0 +1,14 @@
+/* Estilos globales
+   Nuxt importa este archivo desde nuxt.config.ts */
+
+body {
+  background-color: #ffffff;
+  color: #111111;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+html {
+  background-color: #ffffff;
+}
